@@ -1,0 +1,29 @@
+{
+  "model": "cpu_ps_mpf",
+  "group": "PLACE",
+  "stage": "S-run",
+  "metric": "recall_at_1",
+  "value": 0.9941569566726685,
+  "baseline": 0.644407331943512,
+  "criteria": {
+    "metric_min": 0.6944
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-31 16:51:25",
+  "extra": {
+    "data": "KITTI Object, synthetic routes",
+    "seed": 777,
+    "light_reimplementation": true,
+    "database": 1196,
+    "queries": 1207,
+    "simple_reference_recall1": 0.644407331943512,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.002,
+  "end": "2026-12-31 16:51:31"
+}
